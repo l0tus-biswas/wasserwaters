@@ -314,16 +314,17 @@ function product() {
     const t = reduce ? 0 : clock.getElapsedTime();
     const rect = story.getBoundingClientRect();
     const p = clamp((innerHeight * .62 - rect.top) / (rect.height * .92), 0, 1);
-    const a1 = smooth(0, .24, p), a2 = smooth(.22, .56, p), a3 = smooth(.54, .78, p), a4 = smooth(.76, .96, p);
+    const a1 = smooth(0, .2, p), a2 = smooth(.18, .5, p), a3 = smooth(.46, .68, p), a4 = smooth(.64, .82, p);
     m.jar.opacity = .5 * a1; m.band.opacity = .66 * a1; m.inner.opacity = .22 * a1; jar.position.y = BASE - (1 - a1) * .3;
     bp.material.opacity = .35 * (1 - smooth(.1, .5, p)); bp.visible = bp.material.opacity > .01;
     setLevel(jar, a2 * .86); u.water.visible = a2 > .02;
     u.cap.visible = a3 > 0; u.cap.position.y = (1 - a3) * .7; u.cap.rotation.y = (1 - a3) * 18; m.cap.opacity = clamp(a3 * 3, 0, 1);
     u.labelMat.opacity = a4; u.lab.rotation.y = (1 - a4) * -1.3; u.lab.visible = a4 > .01;
     const wasDone = done; done = p > .985;
-    if (!done) { const pr = p; target = .3 * (1 - pr) + pr * Math.PI * 2; vel = 0; }
+    if (!done) { const pr = smooth(0, .8, p); target = .3 * (1 - pr) + pr * Math.PI * 2; vel = 0; }
     else { if (!wasDone) target = Math.PI * 2; if (!drag) { target += vel; vel *= .94; } }
-    rot += (target - rot) * .1;
+    const nowP = performance.now(), dtp = Math.min((nowP - (loop.last || nowP)) / 1000, .25); loop.last = nowP;
+    rot += (target - rot) * (1 - Math.exp(-dtp * 8));
     root.rotation.y = rot; root.position.y = Math.sin(t * 1.2) * .015 * a1;
     u.water.rotation.z = Math.sin(t * 1.9) * .014;
     c.style.cursor = done ? 'grab' : 'default';
@@ -674,9 +675,9 @@ function factory() {
 
 const lazy = (el, fn) => {
   if (!el) return;
-  const io = new IntersectionObserver(es => { if (es[0].isIntersecting) { io.disconnect(); Promise.resolve().then(fn).catch(e => console.warn('3D init failed:', fn.name, e)); } }, {rootMargin: '900px 0px'});
+  const io = new IntersectionObserver(es => { if (es[0].isIntersecting) { io.disconnect(); Promise.resolve().then(fn).catch(e => { console.warn('3D init failed:', fn.name, e); document.documentElement.classList.add('nogl'); }); } }, {rootMargin: '900px 0px'});
   io.observe(el);
 };
-Promise.resolve().then(hero).catch(e => console.warn('3D init failed: hero', e));
+Promise.resolve().then(hero).catch(e => { console.warn('3D init failed: hero', e); document.documentElement.classList.add('nogl'); window.__heroReady = true; });
 lazy($('causticGL'), caustics); lazy($('pin'), factory); lazy($('prodGL'), product);
 setTimeout(() => { window.__heroReady = true; }, 3200);

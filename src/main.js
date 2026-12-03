@@ -1,6 +1,8 @@
 const $=s=>document.querySelector(s), reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const clamp=(v,a,b)=>Math.min(Math.max(v,a),b);
 $('#yr').textContent=new Date().getFullYear();
+/* WebGL available? otherwise show the static jar + plain process list */
+(()=>{let ok=false;try{const c=document.createElement('canvas');ok=!!(c.getContext('webgl2')||c.getContext('webgl'))}catch(e){}if(!ok){document.documentElement.classList.add('nogl');window.__heroReady=true}})();
 
 /* ---------- liquid wipe (intro + section transitions) ---------- */
 const WP=$('#wipe'),wx=WP.getContext('2d');

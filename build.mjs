@@ -46,5 +46,6 @@ let html = fs.readFileSync('src/index.html', 'utf8')
 fs.writeFileSync(`${dist}/index.html`, html);
 fs.writeFileSync(`${dist}/robots.txt`, 'User-agent: *\nAllow: /\n');
 
+fs.copyFileSync('design/wasser-jar.svg', `${dist}/assets/jar.svg`);
 const kb = f => (fs.statSync(f).size / 1024).toFixed(1) + ' KB';
 console.log('index.html', kb(`${dist}/index.html`), '| scene', sceneFile, kb(`${dist}/assets/${sceneFile}`));
