@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WASSER — 20-Litre Jar Water, Bulk Supply from Our Own Plant</title>
+<meta name="description" content="Wasser: packaged drinking water in 20-litre jars, filled at our own plant and supplied in bulk. Place a bulk order online.">
+<meta name="theme-color" content="#031225">
+<!--FONTS-->
+<!--CSS-->
+</head>
+<body>
+<canvas id="wipe" aria-hidden="true"></canvas>
+<div class="cur" id="cur"></div><div class="ring" id="ring"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gMark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fe8ff"/><stop offset="1" stop-color="#1b86d6"/></linearGradient>
+    <symbol id="mark" viewBox="0 0 32 40"><path d="M16 1C16 1 3 16 3 26a13 13 0 0 0 26 0C29 16 16 1 16 1z" fill="url(#gMark)"/><path d="M8 27q4-4 8 0t8 0" fill="none" stroke="#031225" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="arr" viewBox="0 0 16 16"><path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<nav id="nav">
+  <div class="nav-in">
+    <a href="#top" class="logo" aria-label="Wasser home"><svg><use href="#mark"/></svg><span>WASSER</span></a>
+    <div class="links"><a href="#about">The Plant</a><a href="#process">Process</a><a href="#route">Delivery</a><a href="#product">Product</a><a href="#contact">Contact</a></div>
+    <a href="#order" class="btn nav-cta">Bulk order</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <canvas id="heroGL" aria-label="A 20 litre water jar standing in rippling water"></canvas>
+  <div class="wrap hero-in">
+    <div class="eyebrow"><b>01</b> 20-litre drinking water</div>
+    <h1><span class="ln"><span>Pure water,</span></span><span class="ln"><span>from our <em>plant</em></span></span><span class="ln"><span>to your door.</span></span></h1>
+    <p class="lead">Filled and sealed at our own plant, then delivered in bulk to offices, restaurants, events and housing societies.</p>
+    <div class="cta-row">
+      <a href="#order" class="btn">Place a bulk order <svg><use href="#arr"/></svg></a>
+      <a href="#process" class="btn ghost">See how it&rsquo;s made</a>
+    </div>
+  </div>
+  <div class="hero-bar"><div class="wrap"><div><b>01</b><span>Our own plant</span></div><div><b>02</b><span>One product &mdash; 20-litre jars</span></div><div><b>03</b><span>Bulk supply, delivered</span></div></div></div>
+</header>
+
+<!-- ABOUT -->
+<section class="about light" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="eyebrow rv"><b>02</b> The plant</div>
+      <h2 class="rv d1">One product. One plant. <em>Every jar</em> accounted for.</h2>
+      <p class="rv d2">From intake to sealed cap, every step happens inside our own facility, with no middlemen between the plant and your jar.</p>
+      <p class="rv d2" style="color:#a07c1a">[Brand story placeholder &mdash; add the founding story, plant location and the commitment you want customers to hold you to.]</p>
+      <div class="facts rv d3">
+        <div class="fact"><b>20 L</b><span>The only size we fill</span></div>
+        <div class="fact"><b>Own plant</b><span>Purified &amp; filled on-site</span></div>
+        <div class="fact"><b>Bulk-first</b><span>Built for regular volume</span></div>
+      </div>
+    </div>
+    <div class="plant-vis rv d2">
+      <canvas id="causticGL" aria-hidden="true"></canvas>
+      <div class="pv-text"><b>Every drop,<br><em>treated in-house.</em></b><span>Placeholder &mdash; replace with plant photography</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- FACTORY -->
+<section class="process" id="process">
+  <div class="pin" id="pin"><div class="sticky">
+    <canvas id="facGL" aria-label="3D model of the water plant line"></canvas>
+    <div class="hud-top wrap"><div class="eyebrow"><b>03</b> Manufacturing</div><h2>Follow a jar from <em>intake</em> to doorstep.</h2></div>
+    <div class="hud" id="hud"><b id="hN">01 / 07</b><h3 id="hT">Intake</h3><p id="hP"></p><small>Generic 3D model of the line &mdash; to be replaced with your plant&rsquo;s actual equipment.</small></div>
+    <div class="rail" id="rail" aria-label="Process steps"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="hint">Scroll to travel the line</div>
+  </div></div>
+</section>
+
+<!-- ROUTE -->
+<section class="route light ice" id="route">
+  <div class="wrap route-grid">
+    <div>
+      <div class="eyebrow rv"><b>04</b> Delivery</div>
+      <h2 class="rv d1">From our gate to <em>your door.</em></h2>
+      <p class="rv d2">Once your order is confirmed, we schedule the delivery and bring the jars straight from the plant.</p>
+      <div class="rsteps rv d2">
+        <div><b>01</b>You place a bulk order</div>
+        <div><b>02</b>We call to confirm price and date</div>
+        <div><b>03</b>Jars are loaded and dispatched</div>
+        <div><b>04</b>Delivered to your address</div>
+      </div>
+    </div>
+    <div class="mapcard rv d2">
+      <svg id="mapsvg" viewBox="0 0 800 560" role="img" aria-label="Animated delivery route from the Wasser plant to a customer's door">
+        <rect width="800" height="560" fill="#e7f1f8"/>
+        <path d="M-20 200C120 140 200 260 340 220S560 120 820 200V290C600 230 520 330 360 300S110 230 -20 290Z" fill="#cfe5f3"/>
+        <g fill="#dbe8f1"><rect x="40" y="60" width="120" height="70" rx="8"/><rect x="200" y="40" width="90" height="90" rx="8"/><rect x="560" y="300" width="130" height="90" rx="8"/><rect x="90" y="360" width="110" height="130" rx="8"/><rect x="330" y="400" width="150" height="90" rx="8"/><rect x="620" y="50" width="120" height="90" rx="8"/><rect x="420" y="40" width="100" height="70" rx="8"/></g>
+        <g stroke="#fff" stroke-linecap="round" fill="none"><path d="M0 470C180 440 300 520 480 470S700 420 800 440" stroke-width="12"/><path d="M130 0C150 160 90 330 150 560" stroke-width="9"/><path d="M450 0C430 150 520 280 470 560" stroke-width="9"/><path d="M0 330H800" stroke-width="7"/><path d="M700 0C690 120 740 260 700 560" stroke-width="8"/></g>
+        <path id="route" d="M110 450C190 405 250 475 335 385S470 255 555 285S655 160 695 105" fill="none" stroke="#b9cfe0" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/>
+        <path id="routeP" d="M110 450C190 405 250 475 335 385S470 255 555 285S655 160 695 105" fill="none" stroke="#0a4a8f" stroke-width="5" stroke-linecap="round"/>
+        <g transform="translate(110 450)"><circle r="22" fill="#061a33"/><g transform="translate(-9 -12) scale(.58)"><use href="#mark" width="32" height="40"/></g></g>
+        <text x="110" y="492" text-anchor="middle" font-family="Manrope" font-weight="600" font-size="13" letter-spacing="2.5" fill="#061a33">WASSER PLANT</text>
+        <g transform="translate(695 105)"><circle r="26" fill="none" stroke="#22d8ff" stroke-width="2"><animate attributeName="r" values="20;34;20" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.4s" repeatCount="indefinite"/></circle><circle r="17" fill="#0a4a8f"/><path d="M-8 2L0-7 8 2V9H-8Z" fill="#fff"/></g>
+        <text x="695" y="150" text-anchor="middle" font-family="Manrope" font-weight="600" font-size="13" letter-spacing="2.5" fill="#061a33">YOUR DOOR</text>
+        <g id="truck"><g transform="translate(-17 -11)"><rect x="0" y="0" width="22" height="16" rx="2.5" fill="#fff" stroke="#0a4a8f" stroke-width="1.4"/><path d="M22 5h7l5 5v6H22Z" fill="#0a4a8f"/><rect x="3" y="12" width="16" height="2" fill="#22d8ff"/><circle cx="8" cy="17" r="3.4" fill="#061a33"/><circle cx="28" cy="17" r="3.4" fill="#061a33"/></g></g>
+      </svg>
+      <div class="cap">Illustrative route &mdash; service areas to be confirmed</div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT -->
+<section class="product" id="product">
+  <div class="wrap prod-grid">
+    <div class="stage" id="stage">
+      <canvas id="prodGL" aria-label="20 litre jar that assembles as you scroll; drag to rotate once complete"></canvas>
+      <div class="tag t1">Sealed cap</div><div class="tag t2">Easy-grip neck</div><div class="tag t3">20 L capacity</div>
+    </div>
+    <div class="pstory">
+      <div id="story">
+        <div class="blk"><b>01</b><h2>The <em>shell.</em></h2><p>A 20-litre jar, shaped for easy handling and stacking on delivery.</p></div>
+        <div class="blk"><b>02</b><h2>The <em>water.</em></h2><p>Filled with water treated at our own plant, straight on the line.</p></div>
+        <div class="blk"><b>03</b><h2>The <em>seal.</em></h2><p>Capped and sealed before the jar leaves the plant.</p></div>
+        <div class="blk"><b>04</b><h2>The <em>mark.</em></h2><p>Every jar carries the Wasser label, so you know where it came from.</p></div>
+      </div>
+      <div class="pfinal">
+        <div class="eyebrow"><b>05</b> Our product</div>
+        <h2>One jar. <em>Twenty litres.</em></h2>
+        <div class="specs">
+          <div><span>Pack size</span><b>20 litres</b></div>
+          <div><span>Supply</span><b>Bulk orders</b></div>
+          <div><span>Minimum order</span><b class="ph">[set by business]</b></div>
+          <div><span>Pricing</span><b class="ph">Confirmed on order</b></div>
+          <div><span>Jar material &amp; standards</span><b class="ph">[add verified details]</b></div>
+        </div>
+        <div class="qty-box">
+          <div class="qty-top">
+            <div class="stepper"><button type="button" id="minus" aria-label="Decrease">&minus;</button><input id="qty" type="number" min="1" value="25" aria-label="Number of jars"><button type="button" id="plus" aria-label="Increase">+</button></div>
+            <div class="litres">jars = <b id="lt">500</b> litres</div>
+          </div>
+          <div class="presets" id="presets"><button>10</button><button class="on">25</button><button>50</button><button>100</button><button>250</button></div>
+          <a href="#order" class="btn aqua">Order now <svg><use href="#arr"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ORDER -->
+<section class="order light" id="order">
+  <div class="wrap order-grid">
+    <div class="side">
+      <div class="eyebrow rv"><b>06</b> Bulk orders</div>
+      <h2 class="rv d1">Tell us what you need. <em>We&rsquo;ll handle the rest.</em></h2>
+      <p class="rv d2">Share your quantity and delivery details. Our team will call to confirm pricing, availability and delivery.</p>
+      <ul class="how rv d2">
+        <li><i>01</i><span>Submit the form &mdash; it takes under a minute.</span></li>
+        <li><i>02</i><span>We contact you to confirm price and schedule.</span></li>
+        <li><i>03</i><span>Jars are delivered from our plant to your door.</span></li>
+      </ul>
+    </div>
+    <form id="orderForm" class="rv d2" novalidate>
+      <div class="f"><label for="name">Name</label><input id="name" required autocomplete="name" placeholder="Full name or business"></div>
+      <div class="f"><label for="mobile">Mobile number</label><input id="mobile" type="tel" required pattern="[0-9+\s\-]{8,15}" autocomplete="tel" placeholder="+91 98765 43210"></div>
+      <div class="f"><label for="type">Customer type</label>
+        <select id="type" required><option value="">Select&hellip;</option><option>Office / Corporate</option><option>Restaurant / Caf&eacute;</option><option>Event / Catering</option><option>Housing society</option><option>Shop / Retailer</option><option>Factory / Site</option><option>Other</option></select></div>
+      <div class="f"><label for="fq">Jars required (20 L)</label><input id="fq" type="number" min="1" required value="25"></div>
+      <div class="f full"><label for="addr">Delivery address</label><textarea id="addr" required placeholder="Street, area, landmark, city, PIN"></textarea></div>
+      <div class="f"><label for="date">Preferred delivery date</label><input id="date" type="date" required></div>
+      <div class="f"><label for="note">Additional instructions</label><input id="note" placeholder="Floor, gate timings, recurring supply&hellip;"></div>
+      <button class="btn navy" type="submit">Submit bulk order <svg><use href="#arr"/></svg></button>
+      <p class="fine">No payment now. We confirm pricing and delivery with you directly.</p>
+      <div class="done" id="done" role="status">
+        <div class="tick"><svg viewBox="0 0 40 40"><path d="M8 21l8 8 16-18"/></svg></div>
+        <h3>Order received</h3>
+        <p>Thank you, <b id="dName" style="color:var(--ink)"></b>. Our team will call you shortly to confirm.</p>
+        <code id="dRef"></code>
+        <button type="button" class="btn navy" id="again">Place another order</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap c-grid">
+    <div>
+      <div class="eyebrow rv"><b>07</b> Contact</div>
+      <h2 class="rv d1">Talk to <em>the plant.</em></h2>
+      <div class="c-item rv"><div><small>Phone</small><b>+00 00000 00000 <span class="ph">(placeholder)</span></b></div></div>
+      <div class="c-item rv d1"><div><small>WhatsApp</small><b>+00 00000 00000 <span class="ph">(placeholder)</span></b></div></div>
+      <div class="c-item rv d2"><div><small>Plant address</small><b>[Plant address, City, PIN]</b></div></div>
+      <div class="areas rv d2"><span>[Service area 1]</span><span>[Service area 2]</span><span>[Service area 3]</span><span>[Service area 4]</span></div>
+    </div>
+    <div class="map rv d2">
+      <svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke="#22d8ff" stroke-opacity=".16" fill="none"><path d="M0 120C150 100 250 200 400 160S560 60 600 90M0 300C120 260 260 340 380 290S520 330 600 280M200 0C220 120 160 260 240 420M420 0C400 140 480 260 440 420"/><g stroke-opacity=".07"><path d="M0 60H600M0 180H600M0 240H600M0 360H600M100 0V420M320 0V420M520 0V420"/></g></g></svg>
+      <div class="pin1"></div><div class="mt">Embed Google Maps here</div>
+    </div>
+  </div>
+  <footer>
+    <div class="wrap">
+      <div class="big">WASSER</div>
+      <div class="bot"><span>&copy; <span id="yr"></span> Wasser &middot; 20-litre jar water supply</span><span>Pure water, from our plant to your door.</span></div>
+    </div>
+  </footer>
+</section>
+
+<!--MAIN-->
+
+<!--SCENE-->
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "wasserwaters",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Wasser - 20-litre jar drinking water, landing page",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node build.mjs && npx --yes serve dist -l 4173"
+  },
+  "devDependencies": {
+    "@fontsource-variable/manrope": "^5.2.5",
+    "@fontsource/instrument-serif": "^5.2.5",
+    "esbuild": "^0.25.0",
+    "three": "0.160.0"
+  }
+}
